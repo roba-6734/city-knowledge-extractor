@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+data/citykg.db
+data/raw_*.json
+data/validation.log

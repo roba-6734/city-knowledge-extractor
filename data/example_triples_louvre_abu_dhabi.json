@@ -1,0 +1,31 @@
+{
+  "source_url": "https://www.louvreabudhabi.ae/",
+  "building": "Louvre Abu Dhabi",
+  "triples": [
+    {
+      "entity": "Louvre Abu Dhabi",
+      "predicate": "building_name",
+      "value": "Louvre Abu Dhabi",
+      "confidence": 0.99
+    },
+    {
+      "entity": "Louvre Abu Dhabi",
+      "predicate": "location",
+      "value": "Abu Dhabi, United Arab Emirates",
+      "confidence": 0.92
+    },
+    {
+      "entity": "Louvre Abu Dhabi",
+      "predicate": "opening_days",
+      "value": "Tuesday-Sunday",
+      "confidence": 0.76
+    },
+    {
+      "entity": "Louvre Abu Dhabi",
+      "predicate": "website",
+      "value": "https://www.louvreabudhabi.ae/",
+      "confidence": 0.99
+    }
+  ],
+  "note": "Example output artifact for MVP demo. Real output depends on live page content and extraction run date."
+}

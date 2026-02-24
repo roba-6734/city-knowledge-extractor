@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>City KG Extractor</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>City Information Knowledge Extractor</h1>
+    <p>Pipeline: URL -> Scrape -> LLM Extraction -> Triple Review -> Final Store</p>
+
+    <section class="panel">
+      <label for="url">Public building URL</label>
+      <input id="url" type="url" placeholder="https://example-museum.org" />
+      <div class="row">
+        <button id="scrapeBtn">1. Scrape</button>
+        <button id="extractBtn">2. Extract Triples</button>
+      </div>
+      <pre id="status"></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Editable Triples</h2>
+      <table id="tripleTable">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>Predicate</th>
+            <th>Value</th>
+            <th>Confidence</th>
+            <th>Needs Review</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <button id="submitBtn">3. Submit Corrections</button>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
